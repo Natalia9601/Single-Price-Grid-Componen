@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  padding: 65px 20px;
+  font-family: "Karla", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: hsl(204, 43%, 93%);
+  color: hsl(218, 22%, 67%);
+}
+.price-grid {
+  display: grid;
+  grid-template-columns: 320px 320px;
+  grid-template-rows: 220px 260px;
+  justify-content: center;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.price-join {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  padding: 35px 40px;
+  background-color: #ffffff;
+}
+
+.price-join-title {
+  margin: 0 0 15px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: hsl(179, 62%, 43%);
+}
+
+.price-join-subtitle {
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: hsl(71, 73%, 54%);
+}
+
+.price-join-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: hsl(218, 22%, 67%);
+}
+
+.price-plan {
+  grid-column: 1;
+  grid-row: 2;
+  padding: 35px 40px;
+  background-color: hsl(179, 62%, 43%);
+  color: #ffffff;
+}
+
+.price-plan-title {
+  margin: 0 0 15px;
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.price-amount {
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.price-period {
+  font-size: 16px;
+  line-height: 1.2;
+  color: hsl(204, 43%, 93%);
+}
+
+.price-plan-text {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+.price-btn {
+  display: block;
+  width: 240px;
+  padding: 15px 20px;
+  border-radius: 5px;
+  background-color: hsl(71, 73%, 54%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.price-why {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 35px 40px;
+  background-color: hsl(179, 62%, 52%);
+  color: #ffffff;
+}
+
+.price-why-title {
+  margin: 0 0 15px;
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.price-why-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.5;
+  color: hsl(204, 43%, 93%);
+}
+
+@media screen and (max-width: 680px) {
+  .price-grid {
+    grid-template-columns: 335px;
+    grid-template-rows: 260px 250px 260px;
+  }
+
+  .price-join {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 25px;
+  }
+
+  .price-plan {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 25px;
+  }
+
+  .price-why {
+    grid-column: 1;
+    grid-row: 3;
+    padding: 25px;
+  }
+
+  .price-btn {
+    width: 285px;
+  }
+}
